@@ -15,7 +15,7 @@ WDBC — Feature Selection Benchmark
 </p>
 
 <p align="center">
-  <a href="report/Rapport_scientifique_WDBC.pdf"><b>Scientific Report</b></a> •
+  <a href="report/Rapport_scientifique_WDBC_enrichi"><b>Scientific Report</b></a> •
   <a href="notebooks/"><b>Notebooks</b></a> •
   <a href="results/"><b>Experimental Results</b></a> •
   <a href="figures/"><b>Figures</b></a>
@@ -333,7 +333,7 @@ The accompanying scientific report provides a detailed description of:
 - Conclusions and methodological limitations.
 
 <p align="center">
-  <a href="report/Rapport_scientifique_WDBC.pdf">
+  <a href="report/Rapport_scientifique_WDBC_enrichi">
     <img src="https://img.shields.io/badge/Scientific_Report-Read_PDF-B31B1B?style=for-the-badge">
   </a>
 </p>
